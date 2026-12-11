@@ -1,3 +1,4 @@
+@font-face{font-family:"TvInter";font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
 /*
 VOICE: rustig, deskundig, zakelijk-vriendelijk; spreekt de klant aan met "u".
 IDEA: het gesprek uit het logo: één aanspreekpunt dat alle facilitaire draadjes samenbrengt.
@@ -109,6 +110,9 @@ footer a{color:var(--ink);text-decoration:none}footer a:hover{color:var(--blue);
 footer ul{list-style:none;padding:0;margin:0}footer li{padding:4px 0}
 footer .brand{margin-bottom:16px}
 footer .legal{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;font-size:13.5px;line-height:1.7;display:flex;justify-content:space-between;gap:6px 24px;flex-wrap:wrap}
-footer .legal .credit{white-space:nowrap}
-footer .legal .credit a{color:var(--blue);font-weight:600}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+footer .legal .credit{display:inline-flex;align-items:center;gap:9px;white-space:nowrap}
+footer .legal .credit>span{opacity:.85}
+footer .legal .credit .tv{display:inline-flex;align-items:center;gap:6px;font:600 11.5px/1 "TvInter",system-ui,sans-serif;letter-spacing:.2em;color:var(--blue);text-decoration:none;transition:opacity .2s}
+footer .legal .credit .tv:hover{opacity:.75;text-decoration:none}
+footer .legal .credit .tv svg{width:15px;height:15px;flex:none}
